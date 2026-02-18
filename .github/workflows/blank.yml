@@ -30,7 +30,8 @@ jobs:
         shell: bash
         run: |
           # 示例
-          curl -L --retry 3 -O https://github.com/riscv-collab/riscv-gnu-toolchain/releases/download/2026.02.13/riscv64-glibc-ubuntu-24.04-gcc.tar.xz
+          # curl -L --retry 3 -O https://github.com/riscv-collab/riscv-gnu-toolchain/releases/download/2026.02.13/riscv64-glibc-ubuntu-24.04-gcc.tar.xz
+          curl -L -k --retry 3 -O https://github.com/ZinTi/cpp-prebuilt-libs/releases/download/qt/qt-release-6.10.0-20251024-linux-x86_64-gcc.tar.xz
 
       # 上传目标文件（比Release页面下载更快）
       - name: Upload
